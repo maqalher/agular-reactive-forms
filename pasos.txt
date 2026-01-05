@@ -1,0 +1,4 @@
+npx @angular/cli@19 new reactive-forms-app --standalone --routing --style=css
+√ Do you want to enable Server-Side Rendering (SSR) and Static Site Generation
+(SSG/Prerendering)? No
+
